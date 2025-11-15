@@ -18,7 +18,7 @@ try {
 
     // TU CORREO AQUÍ
     $mail->Username = 'axelr8526@gmail.com';
-    $mail->Password = 'unxj rrgd vgop dqsh';
+    $mail->Password = 'contrasena aqui';
 
     $mail->SMTPSecure = 'tls';
     $mail->Port = 587;
