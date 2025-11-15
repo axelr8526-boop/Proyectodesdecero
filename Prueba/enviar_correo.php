@@ -17,14 +17,14 @@ try {
     $mail->SMTPAuth = true;
 
     // TU CORREO AQUÍ
-    $mail->Username = 'axelr8526@gmail.com';
+    $mail->Username = 'juanito@gmail.com';
     $mail->Password = 'contrasena aqui';
 
     $mail->SMTPSecure = 'tls';
     $mail->Port = 587;
 
     // Remitente
-    $mail->setFrom('axelr8526@gmail.com', 'Tienda de juguetes');
+    $mail->setFrom('juanito@gmail.com', 'Tienda de juguetes');
 
     // Destinatario (el cliente)
     $mail->addAddress($_SESSION['correo']);
